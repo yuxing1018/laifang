@@ -47,7 +47,7 @@ export const PAGES: NotebookPage[] = [
     stationeryNote: '上海大学信纸手写（黑笔正文 + 红笔框线与波浪标注）',
     dateSummary: '无日期（墙面重点）',
     pageOrder: 1,
-    scans: [{ url: '/scans/doc2_p01.jpg', label: '原稿 W01（扫描件 2-01）' }],
+    scans: [{ url: './scans/doc2_p01.jpg', label: '原稿 W01（扫描件 2-01）' }],
   },
   {
     id: 'W02',
@@ -61,7 +61,7 @@ export const PAGES: NotebookPage[] = [
     stationeryNote: '粗黑马克笔大字卡（中部含淡红色细字批注）',
     dateSummary: '无日期（墙面重点）',
     pageOrder: 2,
-    scans: [{ url: '/scans/doc2_p02.jpg', label: '原稿 W02（扫描件 2-02）' }],
+    scans: [{ url: './scans/doc2_p02.jpg', label: '原稿 W02（扫描件 2-02）' }],
   },
   {
     id: 'W03',
@@ -75,7 +75,7 @@ export const PAGES: NotebookPage[] = [
     stationeryNote: '粗黑马克笔大字卡（附红色荧光笔底划线强调）',
     dateSummary: '无日期（墙面重点）',
     pageOrder: 3,
-    scans: [{ url: '/scans/doc2_p03.jpg', label: '原稿 W03（扫描件 2-03）' }],
+    scans: [{ url: './scans/doc2_p03.jpg', label: '原稿 W03（扫描件 2-03）' }],
   },
   {
     id: 'W04',
@@ -89,7 +89,7 @@ export const PAGES: NotebookPage[] = [
     stationeryNote: '白纸手写（黑笔正文 + 红笔下划线与方框）',
     dateSummary: '主体无日期；中段含 2025.11.20',
     pageOrder: 4,
-    scans: [{ url: '/scans/doc2_p04.jpg', label: '原稿 W04（扫描件 2-04）' }],
+    scans: [{ url: './scans/doc2_p04.jpg', label: '原稿 W04（扫描件 2-04）' }],
   },
   {
     id: 'W05',
@@ -103,7 +103,7 @@ export const PAGES: NotebookPage[] = [
     stationeryNote: '横版白纸手写（含红字整行与红框标记）',
     dateSummary: '无日期（墙面重点）',
     pageOrder: 5,
-    scans: [{ url: '/scans/doc2_p05.jpg', label: '原稿 W05（扫描件 2-05）' }],
+    scans: [{ url: './scans/doc2_p05.jpg', label: '原稿 W05（扫描件 2-05）' }],
   },
 
   // ===== 笔记本与综合页（第一册） =====
@@ -121,9 +121,9 @@ export const PAGES: NotebookPage[] = [
     pageOrder: 6,
     editorialNote: '本页主体为长期要点（1–11），中间与底部依次补写了三次有日期记录。按页浏览完整保留页内原始顺序；有日期补充同步关联到日期时间线，底层仅存一份。',
     scans: [
-      { url: '/scans/doc1_p01.jpg', label: '主扫描件 P01（扫描件 1-01 · 完整版）' },
+      { url: './scans/doc1_p01.jpg', label: '主扫描件 P01（扫描件 1-01 · 完整版）' },
       {
-        url: '/scans/doc1_p06.jpg',
+        url: './scans/doc1_p06.jpg',
         label: '重复扫描件（扫描件 1-06 · 顶部第1条略裁切）',
         note: '与扫描件 1-01 内容完全一致，保留供核对字迹',
       },
@@ -141,7 +141,7 @@ export const PAGES: NotebookPage[] = [
     stationeryNote: '横线笔记本内页，含红笔左侧“悟到道”大括号与多处红/黑方框',
     dateSummary: '顶部无日期续段；2025.2.13、2.15、2.19、2.21',
     pageOrder: 7,
-    scans: [{ url: '/scans/doc1_p02.jpg', label: '原稿 P02（扫描件 1-02）' }],
+    scans: [{ url: './scans/doc1_p02.jpg', label: '原稿 P02（扫描件 1-02）' }],
   },
   {
     id: 'P03',
@@ -155,7 +155,7 @@ export const PAGES: NotebookPage[] = [
     stationeryNote: '横线笔记本内页，编号 ①–④ 以红圈标出。原扫描顺序位于 1-03 之后，按笔记顺位排在 P04 之前。',
     dateSummary: '2025.1.31、2025.2.2',
     pageOrder: 8,
-    scans: [{ url: '/scans/doc1_p04.jpg', label: '原稿 P03（扫描件 1-04）' }],
+    scans: [{ url: './scans/doc1_p04.jpg', label: '原稿 P03（扫描件 1-04）' }],
   },
   {
     id: 'P04',
@@ -169,7 +169,7 @@ export const PAGES: NotebookPage[] = [
     stationeryNote: '横线笔记本内页，编号 ⑤–⑧ 以红圈标出，底部“周线买入法”未完待续。',
     dateSummary: '上半接续 2025.2.2；下半 2025.2.11、2.12',
     pageOrder: 9,
-    scans: [{ url: '/scans/doc1_p03.jpg', label: '原稿 P04（扫描件 1-03）' }],
+    scans: [{ url: './scans/doc1_p03.jpg', label: '原稿 P04（扫描件 1-03）' }],
   },
   {
     id: 'P05',
@@ -183,7 +183,7 @@ export const PAGES: NotebookPage[] = [
     stationeryNote: '无日期白纸演算页，完整记录 1–5 步计算公式与结果',
     dateSummary: '无日期（演算示例）',
     pageOrder: 10,
-    scans: [{ url: '/scans/doc1_p05.jpg', label: '原稿 P05（扫描件 1-05）' }],
+    scans: [{ url: './scans/doc1_p05.jpg', label: '原稿 P05（扫描件 1-05）' }],
   },
 
   // ===== 听课与有日期实战笔记（第三册） =====
@@ -199,7 +199,7 @@ export const PAGES: NotebookPage[] = [
     stationeryNote: '横线笔记本内页，含“岛型反转”手绘短竖线示意图',
     dateSummary: '1.30、1.31、3.26（年份未注明）、2026.6.24',
     pageOrder: 11,
-    scans: [{ url: '/scans/doc3_p01.jpg', label: '原稿 D01（扫描件 3-01）' }],
+    scans: [{ url: './scans/doc3_p01.jpg', label: '原稿 D01（扫描件 3-01）' }],
   },
 ];
 
