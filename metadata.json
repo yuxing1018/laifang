@@ -1,0 +1,6 @@
+{
+  "name": "个人交易笔记数字化手册",
+  "description": "忠实还原老人手写交易笔记的个人电子交易手册，支持墙面重点、按页浏览、按主题分类、按日期时间线、矢量示意图、全文搜索与原始手稿核对。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
